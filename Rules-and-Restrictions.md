@@ -27,6 +27,8 @@ To ensure fair usage and keep infrastructure costs under control:
 1. Receive multiple warning messages in the server chat.
 2. Be automatically terminated once the 10-hour limit is reached.
 
+💤 **Empty servers will automatically shut down after 10 minutes of inactivity** (no players connected) to free up resources and reduce unnecessary costs.
+
 ---
 
 ## 💸 Community-Funded Service
