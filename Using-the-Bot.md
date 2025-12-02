@@ -8,6 +8,8 @@ This section explains how to interact with TF2-QuickServer through Discord comma
 
 - `/set-user-data <steamId>`
 - `/create-server <region>`
+- `/get-my-servers`
+- `/status`
 - `/terminate-servers`
 
 ---
@@ -48,6 +50,45 @@ Once the server is ready, the bot will reply with:
 - **Connection IP**
 - **RCON Password**
 - **SourceTV link**
+
+---
+
+## 📌 /get-my-servers
+
+Use this command to retrieve all your active server details if you've lost the original message.
+
+**No parameters required.**
+
+💡 This command displays:
+
+- **Connection IP and Port**
+- **Server Password**
+- **RCON Address and Password**
+- **SourceTV IP and Password**
+- **Server Status** (ready, pending, or terminating)
+
+🔒 The response is sent as an **ephemeral message** (only visible to you) to protect your server credentials.
+
+⚠️ **Note:** Connection details are only available for servers with status "ready". Pending servers will show a message indicating details will be available once ready.
+
+---
+
+## 📌 /status
+
+Use this command to view the overall status of all TF2-QuickServer instances across all regions.
+
+**No parameters required.**
+
+📊 This command displays a table showing:
+
+- **Region names**
+- **Number of running servers** (✅ ready)
+- **Number of servers being created** (⏳ pending)
+- **Number of servers being terminated** (🔴 terminating)
+
+💡 Useful for checking server availability and current load across all regions before creating a new server.
+
+🔒 The response is sent as an **ephemeral message** (only visible to you).
 
 ---
 
