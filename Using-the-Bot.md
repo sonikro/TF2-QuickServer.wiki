@@ -2,6 +2,8 @@
 
 This section explains how to interact with TF2-QuickServer through Discord commands.
 
+Join our [Discord Guild](https://discord.gg/HfDgMj73cW)
+
 ---
 
 ## 📦 Available Commands:
