@@ -10,6 +10,7 @@ Join our [Discord Guild](https://discord.gg/HfDgMj73cW)
 
 - `/set-user-data <steamId>`
 - `/create-server <region>`
+- `/get-guild-servers`
 - `/get-my-servers`
 - `/status`
 - `/terminate-servers`
@@ -102,3 +103,24 @@ Use this command to manually delete the TF2 server you created.
 but it’s highly recommended to terminate them manually when you’re done to avoid AFK players preventing automatic shutdown.
 
 ---
+
+## 📌 /get-guild-servers
+
+Use this command to retrieve all active servers belonging to your Discord guild (server).
+
+No parameters required.
+
+🔐 **Requires Administrator permission.** This command is only available to users with the **Administrator** permission in the Discord server.
+
+💡 This command displays a compact table showing per-server details:
+
+• Server ID (truncated)
+• Region name
+• Connection IP and Port
+• SourceTV IP and Port
+• Server Password
+• SourceTV Password
+• RCON Password
+• Server Status (ready only — pending or terminating servers are excluded)
+
+🔒 The response is sent as an ephemeral message (only visible to you) to protect your guild's server credentials.
